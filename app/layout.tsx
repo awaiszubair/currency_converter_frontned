@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Antigravity Currency Converter",
+  title: "TA Solutions Currency Converter",
   description: "Premium Currency Conversion Tool",
 };
 

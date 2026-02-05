@@ -2,14 +2,14 @@ import React from 'react';
 
 export interface HistoryItem {
   id: string;
-  date: string; // Rate date or Transaction date? "List them with date and time". Usually transaction time.
-  rateDate?: string; // If historical
+  date: string;
+  rateDate?: string;
   from: string;
   to: string;
   amount: number;
   result: number;
   rate: number;
-  timestamp: string; // ISO string of when calculation happened
+  timestamp: string;
 }
 
 interface HistoryListProps {
